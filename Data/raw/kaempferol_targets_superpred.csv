@@ -1,0 +1,7 @@
+"Target Name","ChEMBL-ID","UniProt ID","PDB Visualization","TTD ID","Min Activity","Assay type"
+"Carbonic anhydrase VII","CHEMBL2326","P43166","6H38","Not Available","25 nm","Ki"
+"Cytochrome P450 1B1","CHEMBL4878","Q16678","3PM0","Not Available","47 nm","IC50"
+"CDGSH iron-sulfur domain-containing protein 1","CHEMBL1795168","Q9NZ45","4EZF","Not Available","132 nm","Ki"
+"Carbonic anhydrase XII","CHEMBL3242","O43570","5MSA","Not Available","145.9 nm","Ki"
+"Estradiol 17-beta-dehydrogenase 2","CHEMBL2789","P37059","Not Available","Not Available","360 nm","IC50"
+"Dipeptidyl peptidase IV","CHEMBL284","P27487","4A5S","Not Available","490 nm","IC50"

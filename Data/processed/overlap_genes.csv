@@ -1,0 +1,40 @@
+Gene,Hit_by_Compounds,Compound_Count
+MAPK1,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+IL6,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+TP53,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+TNF,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+STAT3,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+SIRT1,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+RELA,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+PTGS2,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+PTEN,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+MMP9,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+MAPT,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+MAPK3,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+AKT1,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+JUN,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+VEGFA,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+HIF1A,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+GSK3B,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+BACE1,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+EGFR,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+BCL2,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+CASP3,Berberine; Curcumin; Kaempferol; Quercetin; Resveratrol,5
+HMOX1,Berberine; Curcumin; Kaempferol; Resveratrol,4
+ESR1,Curcumin; Kaempferol; Quercetin; Resveratrol,4
+NFE2L2,Berberine; Curcumin; Kaempferol; Resveratrol,4
+PPARG,Curcumin; Kaempferol; Quercetin; Resveratrol,4
+APP,Berberine; Curcumin; Resveratrol,3
+CDK2,Kaempferol; Quercetin,2
+NOS3,Curcumin; Resveratrol,2
+BDNF,Berberine; Resveratrol,2
+HSP90AA1,Quercetin,1
+SRC,Quercetin,1
+PIK3CA,Resveratrol,1
+CDKN1A,Quercetin,1
+PIK3CB,Resveratrol,1
+IGF1R,Quercetin,1
+NFKB1,Berberine,1
+MDM2,Quercetin,1
+HSD17B10,Quercetin,1
+ACHE,Berberine,1

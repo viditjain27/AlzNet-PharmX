@@ -1,0 +1,6 @@
+Compound,Formula,MW,HBA,HBD,LogP,TPSA,Rotatable_bonds,GI_absorption,BBB_permeant,Pgp_substrate,Lipinski_violations,Bioavailability,ESOL_class,PAINS_alerts,Synthetic_access,Drug_likeness,BBB_flag,Lipinski_pass
+Curcumin,C21H20O6,368.38,6,2,2.97,93.06,8,High,No,No,0,0.55,Soluble,0,2.97,Drug-like ✓,0,1
+Quercetin,C15H10O6,286.24,6,4,1.2,111.13,1,High,No,No,0,0.55,Soluble,0,3.14,Drug-like ✓,0,1
+Berberine,C20H18NO4+,336.36,4,0,1.45,40.8,3,High,Yes,Yes,0,0.55,Moderately soluble,0,3.42,Drug-like ✓,1,1
+Resveratrol,C14H12O2,212.24,2,2,3.12,40.46,2,High,Yes,No,0,0.55,Soluble,0,1.88,Drug-like ✓,1,1
+Kaempferol,C15H10O5,270.24,5,3,1.49,90.9,1,High,No,No,0,0.55,Soluble,0,3.08,Drug-like ✓,0,1
