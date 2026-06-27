@@ -18,7 +18,7 @@ import os
 # SECTION 1 — FILE PATHS
 # ============================================================
 
-BASE     = "/Users/vidit/BioCompin_MP02_ViditJain"
+BASE     = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 DOCK_DIR = os.path.join(BASE, "08_Molecular_Docking")
 
 SCORES_CSV   = os.path.join(DOCK_DIR, "docking_scores.csv")

@@ -2,7 +2,6 @@
 # step11_network_visualization.py
 # Project: BioCompin_MP02_ViditJain — Alzheimer's Disease
 # Purpose: Final compound→target→pathway hero network figure
-# Author:  Vidit Jain
 # ============================================================
 
 import numpy as np
@@ -19,7 +18,7 @@ import time
 # SECTION 1 — FILE PATHS
 # ============================================================
 
-BASE    = "/Users/vidit/BioCompin_MP02_ViditJain"
+BASE    = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 OUT_DIR = os.path.join(BASE, "10_Network_Visualization")
 os.makedirs(OUT_DIR, exist_ok=True)
 
@@ -435,7 +434,7 @@ plt.tight_layout()
 plt.savefig(HERO_PNG, dpi=300, bbox_inches='tight',
             facecolor='#0d1117', edgecolor='none')
 plt.close()
-progress("Hero figure", 100, "saved ✅")
+progress("Hero figure", 100, "saved [DONE]")
 
 # ============================================================
 # SECTION 7 — FIGURE 2: PROJECT SUMMARY INFOGRAPHIC
@@ -654,17 +653,17 @@ ax6.set_facecolor('#0d1b2e')
 ax6.axis('off')
 
 findings = [
-    ("🎯", "BEST COMPOUND", "Berberine",
+    (">", "BEST COMPOUND", "Berberine",
      "Highest hub score & best docking"),
-    ("🔬", "BEST DOCKING",  "−10.3 kcal/mol",
-     "Berberine–AKT1 (CB-Dock2)"),
-    ("🧠", "BBB PERMEANT",  "Berberine & Resveratrol",
-     "Can reach brain — critical for AD"),
-    ("💊", "LIPINSKI Ro5",  "All 5 compounds PASS",
+    (">", "BEST DOCKING",  "-10.3 kcal/mol",
+     "Berberine-AKT1 (CB-Dock2)"),
+    (">", "BBB PERMEANT",  "Berberine & Resveratrol",
+     "Can reach brain - critical for AD"),
+    (">", "LIPINSKI Ro5",  "All 5 compounds PASS",
      "All drug-like, High GI absorption"),
-    ("🔗", "OVERLAP GENES", "28 AD target genes",
-     "Hit by ≥1 compound"),
-    ("⚡", "MD STABILITY",  "RMSD = 1.95 Å",
+    (">", "OVERLAP GENES", "28 AD target genes",
+     "Hit by >=1 compound"),
+    (">", "MD STABILITY",  "RMSD = 1.95 A",
      "Stable complex at 100 ns"),
 ]
 
@@ -693,7 +692,7 @@ for i, (icon, label, value, detail) in enumerate(findings):
         ax6.axhline(y=y - 0.088, xmin=0.03, xmax=0.97,
                     color='#2d3748', linewidth=0.8)
 
-progress("Infographic", 100, "all panels done ✅")
+progress("Infographic", 100, "all panels done [DONE]")
 
 fig2.suptitle(
     'Project Summary — Integrating Bioinformatics & Network '
@@ -714,28 +713,25 @@ plt.close()
 # ============================================================
 
 print("\n\n" + "=" * 60)
-print("✅ STEP 11 COMPLETE — FINAL ANALYSIS DONE")
+print("[DONE] STEP 11 COMPLETE — FINAL ANALYSIS DONE")
 print("=" * 60)
 print(f"\n  Files created:")
 print(f"  → compound_target_pathway_network.png")
 print(f"  → project_summary_infographic.png")
 print(f"\n  Both saved to: 10_Network_Visualization/")
 print(f"\n{'='*60}")
-print(f"  🎉 ALL 11 ANALYSIS STEPS COMPLETE!")
+print(f"  [COMPLETED] ALL 11 ANALYSIS STEPS COMPLETE!")
 print(f"{'='*60}")
 print(f"\n  PHASE 1 STATUS:")
-print(f"  ✅ Step  1  Folder structure")
-print(f"  ✅ Step  2  Disease gene collection (107 genes)")
-print(f"  ✅ Step  3  Compound target fetching (184 pairs)")
-print(f"  ✅ Step  4  Venn overlap analysis (28 genes)")
-print(f"  ✅ Step  5  PPI Network (STRING DB)")
-print(f"  ✅ Step  6  Hub gene identification")
-print(f"  ✅ Step  7  Pathway enrichment (KEGG+GO+Reactome)")
-print(f"  ✅ Step  8  ADMET analysis (SwissADME)")
-print(f"  ✅ Step  9  Molecular docking (25 runs)")
-print(f"  ✅ Step 10  MD simulation (Berberine-AKT1)")
-print(f"  ✅ Step 11  Final network visualisation")
-print(f"\n  ⏭️  NEXT: Phase 2 — GitHub upload")
-print(f"  ⏭️  THEN: Phase 3 — Final report (DOCX)")
-print(f"  ⏭️  THEN: Phase 4 — LinkedIn post")
+print(f"  [X] Step  1  Folder structure")
+print(f"  [X] Step  2  Disease gene collection (107 genes)")
+print(f"  [X] Step  3  Compound target fetching (184 pairs)")
+print(f"  [X] Step  4  Venn overlap analysis (28 genes)")
+print(f"  [X] Step  5  PPI Network (STRING DB)")
+print(f"  [X] Step  6  Hub gene identification")
+print(f"  [X] Step  7  Pathway enrichment (KEGG+GO+Reactome)")
+print(f"  [X] Step  8  ADMET analysis (SwissADME)")
+print(f"  [X] Step  9  Molecular docking (25 runs)")
+print(f"  [X] Step 10  MD simulation (Berberine-AKT1)")
+print(f"  [X] Step 11  Final network visualisation")
 print("=" * 60)

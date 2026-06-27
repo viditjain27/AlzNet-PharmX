@@ -1,0 +1,113 @@
+# ============================================================
+# .gitignore — AlzNet-PharmX
+# Bioinformatics / Python / macOS
+# ============================================================
+
+# ── macOS system files ───────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.AppleDouble
+.LSOverride
+Icon
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+*.so
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Jupyter Notebooks ────────────────────────────────────────
+.ipynb_checkpoints
+*.ipynb
+
+# ── Large binary / data files ────────────────────────────────
+# Uncomment if PDB files are too large for GitHub (>100MB)
+# *.pdb
+# *.sdf
+# *.mol2
+
+# Trajectory files (can be very large)
+*.xtc
+*.trr
+*.dcd
+*.nc
+*.crd
+*.mdcrd
+*.dms
+
+# GROMACS output files
+*.tpr
+*.edr
+*.gro
+*.top
+*.itp
+*.ndx
+*.log
+*.cpt
+*.xtc
+mdout.mdp
+\#*\#
+
+# ── Temporary / intermediate files ───────────────────────────
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.cache/
+
+# ── IDE / Editor files ───────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.spyproject
+.spyderproject
+
+# ── R ────────────────────────────────────────────────────────
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# ── Reports (keep template, ignore generated) ────────────────
+# Report/*.pdf
+# Report/*.docx
+
+# ── Credentials / secrets (never commit these) ───────────────
+*.pem
+*.key
+*.env
+.env.*
+secrets.yaml
+config_private.py

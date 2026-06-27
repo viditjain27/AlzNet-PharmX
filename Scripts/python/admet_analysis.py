@@ -21,7 +21,7 @@ warnings.filterwarnings('ignore')
 # SECTION 1 — FILE PATHS
 # ============================================================
 
-BASE     = "/Users/vidit/BioCompin_MP02_ViditJain"
+BASE     = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 ADMET    = os.path.join(BASE, "07_ADMET_Analysis")
 
 RAW_CSV      = os.path.join(ADMET, "admet_swissadme_raw.csv")
@@ -139,7 +139,7 @@ df = pd.DataFrame(summary_rows)
 
 # Add derived columns
 df['Drug_likeness'] = df['Lipinski_violations'].apply(
-    lambda x: 'Drug-like ✓' if x == 0 else f'{x} violation(s)'
+    lambda x: 'Drug-like (Pass)' if x == 0 else f'{x} violation(s)'
 )
 df['BBB_flag']      = df['BBB_permeant'].str.strip().str.upper().map(
     {'YES': 1, 'NO': 0}
@@ -152,8 +152,8 @@ print(f"\n    {'Compound':<14} {'MW':<8} {'LogP':<7} {'HBD':<5} "
 print(f"    {'-'*14} {'-'*8} {'-'*7} {'-'*5} "
       f"{'-'*5} {'-'*7} {'-'*6} {'-'*7} {'-'*10}")
 for _, r in df.iterrows():
-    bbb = 'Yes' if r['BBB_flag'] else '❌ No'
-    lip = 'Pass' if r['Lipinski_pass'] else '❌ Fail'
+    bbb = 'Yes' if r['BBB_flag'] else 'No'
+    lip = 'Pass' if r['Lipinski_pass'] else 'Fail'
     print(f"    {r['Compound']:<14} {r['MW']:<8.1f} {r['LogP']:<7.2f} "
           f"{r['HBD']:<5} {r['HBA']:<5} {r['TPSA']:<7.1f} "
           f"{bbb:<10} {r['GI_absorption']:<7} {lip}")
@@ -374,19 +374,19 @@ print("=" * 60)
 
 print(f"\n  Lipinski Rule of 5 (drug-likeness):")
 for _, r in df.iterrows():
-    status = "PASSES" if r['Lipinski_pass'] else "❌ FAILS"
+    status = "PASSES" if r['Lipinski_pass'] else "FAILS"
     print(f"    {r['Compound']:<14} {status}  "
           f"(MW={r['MW']:.0f}, LogP={r['LogP']:.2f}, "
           f"HBD={r['HBD']}, HBA={r['HBA']})")
 
 print(f"\n  Blood-Brain Barrier penetration (critical for AD):")
 for _, r in df.iterrows():
-    status = "YES — can reach brain" if r['BBB_flag'] else "❌ No"
+    status = "YES — can reach brain" if r['BBB_flag'] else "No"
     print(f"    {r['Compound']:<14} {status}")
 
 print(f"\n  GI Absorption:")
 for _, r in df.iterrows():
-    status = "High" if r['GI_absorption'] == 'High' else "⚠️  Low"
+    status = "High" if r['GI_absorption'] == 'High' else "Low"
     print(f"    {r['Compound']:<14} {status}")
 
 print(f"\n  Files created:")

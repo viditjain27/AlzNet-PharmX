@@ -26,7 +26,7 @@ warnings.filterwarnings('ignore')
 # SECTION 1 — FILE PATHS
 # ============================================================
 
-BASE     = "/Users/vidit/BioCompin_MP02_ViditJain"
+BASE     = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 PPI_DIR  = os.path.join(BASE, "04_PPI_Network")
 OUT_DIR  = os.path.join(BASE, "05_Hub_Genes")
 

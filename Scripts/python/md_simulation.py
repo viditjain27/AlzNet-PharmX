@@ -20,7 +20,7 @@ import sys
 # SECTION 1 — FILE PATHS
 # ============================================================
 
-BASE   = "/Users/vidit/BioCompin_MP02_ViditJain"
+BASE   = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 MD_DIR = os.path.join(BASE, "09_Molecular_Dynamics")
 os.makedirs(MD_DIR, exist_ok=True)
 

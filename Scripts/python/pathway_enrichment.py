@@ -19,7 +19,7 @@ warnings.filterwarnings('ignore')
 # SECTION 1 — FILE PATHS
 # ============================================================
 
-BASE    = "/Users/vidit/BioCompin_MP02_ViditJain"
+BASE    = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 ENR_DIR = os.path.join(BASE, "06_Pathway_Enrichment")
 
 KEGG_FILE     = os.path.join(ENR_DIR, "KEGG_enrichment.tsv")
