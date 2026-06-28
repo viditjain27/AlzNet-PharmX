@@ -349,7 +349,8 @@ Key databases and tools used in this study:
 ## 👤 Author
 
 **Vidit Jain**
-PGP — Bioinformatics, Genomics and Data Science
+
+Bioinformatician, AI/ML and Computational Biology
 
 ---
 
@@ -357,7 +358,7 @@ PGP — Bioinformatics, Genomics and Data Science
 
 ---
 
-*Built under the Mini Project programme by*
+*Built under the Mini Project by*
 **Bversity School of Biosciences**
 
 ---
